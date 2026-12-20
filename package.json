@@ -11,8 +11,11 @@
   "license": "ISC",
   "dependencies": {
     "express": "^4.22.3",
-    "nedb": "^1.8.0",
     "nodemon": "^3.1.14",
     "socket.io": "^4.8.4"
+  },
+  "overrides": {
+    "braces": "3.0.3",
+    "minimatch": "11.0.19"
   }
 }
